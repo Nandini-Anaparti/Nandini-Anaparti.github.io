@@ -747,3 +747,24 @@ button:focus-visible {
     }
 
 }
+
+/* Risk Matrix */
+
+.risk-matrix-figure {
+    margin: 25px 0 0;
+    padding: 0;
+}
+
+.risk-matrix-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.risk-matrix-figure figcaption {
+    margin-top: 8px;
+    margin-bottom: 0;
+}
