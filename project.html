@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Water Resilience in Healthcare Facilities - ENGR 499 Capstone Project">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Nandini Anaparti | Capstone Project</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar container">
+
+            <a class="logo" href="index.html">
+                nandini<span>.</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">About Me</a></li>
+                <li>
+                    <a href="project.html" class="active" aria-current="page">Capstone Project</a>
+                </li>
+                <li><a href="reflection.html">Reflection</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Project Introduction -->
+
+        <section class="hero">
+            <div class="container">
+
+                <span class="eyebrow">
+                    ENGR 499 · Engineering Capstone · 2026–2027
+                </span>
+
+                <h1>
+                    Water Resilience in
+                    <span>Healthcare Facilities.</span>
+                </h1>
+
+                <p class="lead">
+                    Developing a decision-support tool to help
+                    Interior Health identify water supply
+                    vulnerabilities, understand their causes,
+                    and make informed decisions about potential
+                    improvements.
+                </p>
+
+                <div>
+                    <span class="tag">Interior Health</span>
+                    <span class="tag">Group I8</span>
+                    <span class="tag">Multidisciplinary Engineering</span>
+                    <span class="tag">In Progress</span>
+                </div>
+
+                <figure class="diagram">
+
+                    <svg viewBox="0 0 900 300" role="img"
+                        aria-label="Conceptual illustration showing water supply connected to a healthcare facility and a decision-support tool">
+
+                        <rect width="900" height="300" rx="18" fill="#edf5ef" />
+
+                        <!-- Water supply -->
+
+                        <circle cx="145" cy="140" r="75" fill="#d2e9dd" />
+
+                        <path d="M145 75
+                                 C125 106 100 135 100 160
+                                 A45 45 0 0 0 190 160
+                                 C190 135 165 106 145 75Z" fill="#6eae9d" />
+
+                        <text x="145" y="255" text-anchor="middle" fill="#17322f" font-size="20" font-weight="bold">
+                            Water Supply
+                        </text>
+
+                        <!-- Connection -->
+
+                        <path d="M230 145 H335" stroke="#206b60" stroke-width="4" stroke-dasharray="8 7" />
+
+                        <!-- Healthcare building -->
+
+                        <rect x="350" y="75" width="200" height="145" rx="10" fill="#ffffff" stroke="#83b6a4"
+                            stroke-width="3" />
+
+                        <rect x="423" y="170" width="54" height="50" fill="#c5e0d4" />
+
+                        <rect x="375" y="150" width="30" height="30" fill="#c5e0d4" />
+
+                        <rect x="495" y="150" width="30" height="30" fill="#c5e0d4" />
+
+                        <path d="M450 95 V140 M428 117 H472" stroke="#206b60" stroke-width="13" />
+
+                        <text x="450" y="255" text-anchor="middle" fill="#17322f" font-size="20" font-weight="bold">
+                            Healthcare Facility
+                        </text>
+
+                        <!-- Connection -->
+
+                        <path d="M565 145 H650" stroke="#206b60" stroke-width="4" stroke-dasharray="8 7" />
+
+                        <!-- Decision-support tool -->
+
+                        <rect x="665" y="80" width="180" height="140" rx="10" fill="#17322f" />
+
+                        <rect x="680" y="97" width="150" height="105" rx="5" fill="#ffffff" />
+
+                        <rect x="700" y="157" width="24" height="30" rx="3" fill="#a7d4bf" />
+
+                        <rect x="740" y="135" width="24" height="52" rx="3" fill="#6eae9d" />
+
+                        <rect x="780" y="115" width="24" height="72" rx="3" fill="#206b60" />
+
+                        <text x="755" y="255" text-anchor="middle" fill="#17322f" font-size="20" font-weight="bold">
+                            Decision Support
+                        </text>
+
+                    </svg>
+
+                    <figcaption>
+                        Figure 1. Conceptual illustration of the
+                        project's objective: using water-related
+                        information to support resilience assessments
+                        and decision-making in healthcare facilities.
+                    </figcaption>
+
+                </figure>
+            </div>
+        </section>
+
+        <!-- Problem Statement -->
+
+        <section class="section-white">
+            <div class="container">
+
+                <span class="eyebrow">01 · Understanding the problem</span>
+
+                <h2>Why water resilience matters</h2>
+
+                <div class="narrow">
+                    <p>
+                        Healthcare facilities depend on a reliable
+                        water supply for patient care, sanitation,
+                        medical equipment and building operations.
+                        Disruptions caused by drought, contamination
+                        or infrastructure failures can affect their
+                        ability to provide essential services.
+                    </p>
+
+                    <p>
+                        Interior Health manages over 220 healthcare
+                        facilities across British Columbia's Interior.
+                        However, the information available on water
+                        consumption, infrastructure and existing
+                        vulnerabilities is not always complete or
+                        consistent.
+                    </p>
+
+                    <p>
+                        Our project aims to help Interior Health
+                        better understand these vulnerabilities
+                        and identify where further investigation
+                        or investment may be necessary.
+                    </p>
+                </div>
+
+                <div class="grid">
+
+                    <div class="card">
+                        <div class="card-number">220+</div>
+                        <h3>Healthcare facilities</h3>
+                        <p>
+                            Across Interior Health's broader
+                            facility portfolio.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-number">50–60</div>
+                        <h3>Target facilities</h3>
+                        <p>
+                            Approximate number of facilities
+                            within our proposed project scope.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-number">3</div>
+                        <h3>Engineering disciplines</h3>
+                        <p>
+                            Computer, Civil and Mechanical
+                            Engineering working together.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Objectives -->
+
+        <section>
+            <div class="container">
+
+                <span class="eyebrow">02 · Project objectives</span>
+
+                <h2>What we are trying to achieve</h2>
+
+                <p class="section-description">
+                    Our proposed solution is intended to connect
+                    available data with meaningful assessments
+                    and practical recommendations.
+                </p>
+
+                <figure class="diagram">
+
+                    <div class="process-flow">
+
+                        <div class="process-box">
+                            <span class="eyebrow">Step 01</span>
+                            <h3>Data Collection</h3>
+                            <p>
+                                Identify available information,
+                                missing inputs and appropriate
+                                data collection methods.
+                            </p>
+                        </div>
+
+                        <div class="flow-arrow">→</div>
+
+                        <div class="process-box">
+                            <span class="eyebrow">Step 02</span>
+                            <h3>Risk Assessment</h3>
+                            <p>
+                                Evaluate internal and external
+                                factors affecting water resilience
+                                at individual facilities.
+                            </p>
+                        </div>
+
+                        <div class="flow-arrow">→</div>
+
+                        <div class="process-box">
+                            <span class="eyebrow">Step 03</span>
+                            <h3>Recommendations</h3>
+                            <p>
+                                Identify potential improvements
+                                and communicate findings to
+                                support decision-making.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <figcaption>
+                        Figure 2. Proposed functional workflow
+                        of the decision-support tool, progressing
+                        from data collection to assessment and
+                        facility-specific recommendations.
+                    </figcaption>
+
+                </figure>
+            </div>
+        </section>
+
+        <!-- Design Evolution -->
+
+        <section class="section-white">
+            <div class="container">
+
+                <span class="eyebrow">03 · Design evolution</span>
+
+                <h2>How our approach changed</h2>
+
+                <div class="narrow">
+                    <p>
+                        Our project builds on previous work that
+                        used available data to rank healthcare
+                        facilities based on their water resilience.
+                        While this provided a starting point,
+                        ranking facilities did not necessarily
+                        explain the specific vulnerabilities
+                        affecting each facility.
+                    </p>
+
+                    <p>
+                        Through discussions with our client and
+                        faculty advisor, we moved towards an
+                        approach that assesses facilities
+                        individually and identifies the factors
+                        contributing to their vulnerabilities.
+                        This would make the results more useful
+                        when determining what improvements
+                        may be needed.
+                    </p>
+                </div>
+
+                <figure class="diagram">
+
+                    <svg viewBox="0 0 900 320" role="img"
+                        aria-label="Comparison between relative facility ranking and individual vulnerability assessment">
+
+                        <!-- Previous approach -->
+
+                        <rect x="15" y="20" width="380" height="280" rx="16" fill="white" stroke="#c8dcd0" />
+
+                        <text x="40" y="55" font-size="16" font-weight="bold" fill="#206b60">
+                            PREVIOUS APPROACH
+                        </text>
+
+                        <text x="40" y="90" font-size="23" font-weight="bold" fill="#17322f">
+                            Relative facility ranking
+                        </text>
+
+                        <text x="40" y="130" font-size="14" fill="#52665f">
+                            Facility A
+                        </text>
+
+                        <rect x="115" y="115" width="235" height="20" rx="5" fill="#6eae9d" />
+
+                        <text x="40" y="170" font-size="14" fill="#52665f">
+                            Facility B
+                        </text>
+
+                        <rect x="115" y="155" width="175" height="20" rx="5" fill="#98c8b6" />
+
+                        <text x="40" y="210" font-size="14" fill="#52665f">
+                            Facility C
+                        </text>
+
+                        <rect x="115" y="195" width="115" height="20" rx="5" fill="#c6e1d5" />
+
+                        <text x="40" y="260" font-size="14" fill="#52665f">
+                            Which facility ranks higher or lower?
+                        </text>
+
+                        <!-- Arrow -->
+
+                        <path d="M412 160 H480" stroke="#206b60" stroke-width="4" />
+
+                        <path d="M468 149 L481 160 L468 171" fill="none" stroke="#206b60" stroke-width="4" />
+
+                        <!-- Revised approach -->
+
+                        <rect x="500" y="20" width="385" height="280" rx="16" fill="white" stroke="#83b6a4" />
+
+                        <text x="525" y="55" font-size="16" font-weight="bold" fill="#206b60">
+                            REVISED APPROACH
+                        </text>
+
+                        <text x="525" y="90" font-size="23" font-weight="bold" fill="#17322f">
+                            Individual assessment
+                        </text>
+
+                        <rect x="525" y="110" width="330" height="32" rx="6" fill="#dcf1e7" />
+
+                        <text x="540" y="132" font-size="15" fill="#17322f">
+                            External water supply risks
+                        </text>
+
+                        <rect x="525" y="154" width="330" height="32" rx="6" fill="#dcf1e7" />
+
+                        <text x="540" y="176" font-size="15" fill="#17322f">
+                            Internal infrastructure and preparedness
+                        </text>
+
+                        <rect x="525" y="198" width="330" height="32" rx="6" fill="#dcf1e7" />
+
+                        <text x="540" y="220" font-size="15" fill="#17322f">
+                            Missing data and assumptions
+                        </text>
+
+                        <text x="525" y="260" font-size="14" fill="#52665f">
+                            What is the problem, and what can be done?
+                        </text>
+
+                    </svg>
+
+                    <figcaption>
+                        Figure 3. Comparison between the previous
+                        ranking-based approach and our revised
+                        facility-specific approach. The bars are
+                        illustrative and do not represent actual
+                        healthcare facility data.
+                    </figcaption>
+
+                </figure>
+
+                <h3 style="margin-top: 40px;">
+                    Our progress throughout Term 1
+                </h3>
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+
+                        <span class="timeline-date">
+                            September – Early October 2026
+                        </span>
+
+                        <h3>Research and problem identification</h3>
+
+                        <p>
+                            We reviewed previous project work,
+                            researched water-related risks and
+                            began discussions with Interior Health
+                            to better understand the problem
+                            and client expectations.
+                        </p>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <span class="timeline-date">
+                            October 2026
+                        </span>
+
+                        <h3>Scope development and refinement</h3>
+
+                        <p>
+                            We considered different approaches
+                            to the project scope. Feedback from
+                            our faculty advisor helped us focus
+                            on defining the problem and its
+                            boundaries before deciding on
+                            a specific solution.
+                        </p>
+
+                        <p>
+                            We also established that an individual
+                            facility assessment would provide
+                            more actionable information than
+                            a relative ranking alone.
+                        </p>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <span class="timeline-date">
+                            November 2026
+                        </span>
+
+                        <h3>Design requirements and constraints</h3>
+
+                        <p>
+                            We refined our design specifications
+                            through client discussions, identified
+                            data limitations, considered stakeholder
+                            needs, and established requirements
+                            for transparency, ease of use and
+                            maintainability.
+                        </p>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <span class="timeline-date">
+                            Term 2 · Planned
+                        </span>
+
+                        <h3>Detailed design and prototyping</h3>
+
+                        <p>
+                            Our next steps involve developing
+                            the assessment methodology, selecting
+                            an appropriate implementation,
+                            building a prototype and evaluating
+                            its performance against the design
+                            requirements.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Perspective -->
+
+        <section>
+            <div class="container">
+
+                <span class="eyebrow">04 · Engineering considerations</span>
+
+                <h2>Design requirements and constraints</h2>
+
+                <p class="section-description">
+                    Developing a useful tool involves more than
+                    calculating a risk score. Our design needs
+                    to account for the quality of available
+                    data, the differences between facilities,
+                    and the needs of its intended users.
+                </p>
+
+                <div class="grid grid-two">
+
+                    <article class="card">
+                        <span class="tag">Data Integrity</span>
+
+                        <h3>Incomplete information</h3>
+
+                        <p>
+                            A major challenge is that facility-level
+                            water consumption and infrastructure
+                            information is not always available.
+                            Our assessment methodology must identify
+                            missing information and assumptions
+                            rather than produce unsupported results.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Usability</span>
+
+                        <h3>Minimizing staff workload</h3>
+
+                        <p>
+                            Facility staff already have significant
+                            responsibilities. Our design requirements
+                            specify that annual data collection
+                            should take no more than two hours
+                            to complete.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Risk Assessment</span>
+
+                        <h3>Transparent methodology</h3>
+
+                        <p>
+                            The proposed risk assessment must account
+                            for both internal and external factors.
+                            The methodology should be transparent
+                            and adjustable as new information or
+                            assessment criteria become available.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Decision Support</span>
+
+                        <h3>Meaningful recommendations</h3>
+
+                        <p>
+                            The tool should help users understand
+                            what contributes to a facility's
+                            vulnerabilities and identify potential
+                            improvements or areas requiring
+                            further investigation.
+                        </p>
+                    </article>
+
+                </div>
+
+                <figure>
+                    <img src="assets/capstone/risk-matrix.svg" alt="Water resilience project risk assessment matrix"
+                        class="figure-image" loading="lazy">
+
+                    <figcaption>
+                        Figure 4. Risk assessment matrix developed
+                        during Term 1 to evaluate the probability
+                        and severity of identified project and
+                        water resilience risks.
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- Individual Contributions -->
+
+        <section class="section-white">
+            <div class="container">
+
+                <span class="eyebrow">05 · My contributions</span>
+
+                <h2>My role in the project</h2>
+
+                <div class="narrow">
+
+                    <p>
+                        As the Computer Engineering student in
+                        our five-member multidisciplinary team,
+                        I've been involved in understanding the
+                        problem, researching potential approaches
+                        and contributing to discussions around
+                        project scope and design requirements.
+                    </p>
+
+                    <p>
+                        For our Term 1 design brief, I was
+                        responsible for developing the introduction
+                        and project management sections of
+                        the report.
+                    </p>
+
+                </div>
+
+                <div class="grid grid-two">
+
+                    <article class="card">
+                        <h3>Problem and objective definition</h3>
+
+                        <p>
+                            Documented the project background,
+                            the limitations of previous work,
+                            our proposed direction and the
+                            objectives of the decision-support
+                            tool.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Project management structure</h3>
+
+                        <p>
+                            Documented team roles, responsibilities,
+                            our work breakdown structure, project
+                            timeline, communication methods and
+                            approach to tracking progress.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Multidisciplinary collaboration</h3>
+
+                        <p>
+                            Worked with Civil and Mechanical
+                            Engineering teammates to understand
+                            the relationship between infrastructure,
+                            environmental risks and the proposed
+                            software component.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Software design considerations</h3>
+
+                        <p>
+                            Considered how the proposed tool
+                            could organize information, communicate
+                            uncertainties and present results
+                            in a way that is useful to its
+                            intended users.
+                        </p>
+                    </article>
+
+                </div>
+
+
+                <!-- Interactive Project Management Artifacts -->
+
+                <div class="project-artifacts">
+
+                    <span class="eyebrow">
+                        Project Management Artifacts
+                    </span>
+
+                    <h2>From planning to execution</h2>
+
+                    <p class="section-description">
+                        Our work breakdown structure and project timeline
+                        help us organize the project into manageable tasks,
+                        coordinate responsibilities across disciplines,
+                        and track our progress throughout the academic year.
+                    </p>
+
+                    <!-- Work Breakdown Structure -->
+
+                    <figure class="artifact">
+
+                        <div class="artifact-header">
+
+                            <div>
+                                <span class="tag">Project Planning</span>
+                                <span class="tag">Interactive</span>
+
+                                <h3>Work Breakdown Structure (WBS)</h3>
+                            </div>
+
+                            <a href="https://miro.com/app/board/uXjVEMtaVbc=/" target="_blank" rel="noopener noreferrer"
+                                class="button button-outline">
+                                Open in Miro ↗
+                            </a>
+
+                        </div>
+
+                        <div class="miro-container">
+
+                            <iframe
+                                src="https://miro.com/app/live-embed/uXjVEMtaVbc=/?embedMode=view_only_without_ui&moveToViewport=-696,1703,2974,1117&embedId=275395242305"
+                                title="Capstone Project Work Breakdown Structure" loading="lazy" allow="fullscreen"
+                                allowfullscreen>
+                            </iframe>
+
+                        </div>
+
+                        <figcaption>
+                            Work Breakdown Structure (WBS) developed during
+                            Term 1 to divide our capstone project into three
+                            hierarchical levels: the overall project, seven
+                            main work areas, and individual tasks. This
+                            structure helps our team define responsibilities,
+                            identify the work that needs to be completed,
+                            and coordinate activities across engineering
+                            disciplines.
+                        </figcaption>
+
+                        <p class="interaction-hint">
+                            Interactive board · Zoom and pan to explore
+                            the individual work areas and tasks.
+                        </p>
+
+                    </figure>
+
+                    <!-- Gantt Chart -->
+
+                    <figure class="artifact">
+
+                        <div class="artifact-header">
+
+                            <div>
+                                <span class="tag">Project Scheduling</span>
+                                <span class="tag">Interactive</span>
+
+                                <h3>Project Timeline (Gantt Chart)</h3>
+                            </div>
+
+                            <a href="https://miro.com/app/board/uXjVEMyfuVY=/" target="_blank" rel="noopener noreferrer"
+                                class="button button-outline">
+                                Open in Miro ↗
+                            </a>
+
+                        </div>
+
+                        <div class="miro-container gantt-container">
+
+                            <iframe
+                                src="https://miro.com/app/live-embed/uXjVEMyfuVY=/?embedMode=view_only_without_ui&moveToViewport=-143683,-13839,203525,44088&embedId=340376986905"
+                                title="Capstone Project Gantt Chart and Timeline" loading="lazy" allow="fullscreen"
+                                allowfullscreen>
+                            </iframe>
+
+                        </div>
+
+                        <figcaption>
+                            Project Gantt chart showing the scheduled
+                            progression of our capstone project from initial
+                            research and problem definition through conceptual
+                            design, detailed development, prototyping, and
+                            evaluation. The timeline provides a reference
+                            for monitoring progress and adjusting planned
+                            activities as the project develops.
+                        </figcaption>
+
+                        <p class="interaction-hint">
+                            Interactive board · Zoom in to explore
+                            individual tasks, milestones and scheduled activities.
+                        </p>
+
+                    </figure>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Outcomes -->
+
+        <section>
+            <div class="container">
+
+                <span class="eyebrow">06 · Outcomes and next steps</span>
+
+                <h2>Where we are now</h2>
+
+                <p class="section-description">
+                    By the end of Term 1, our team has developed
+                    the foundation needed to move from problem
+                    definition into detailed design and development.
+                </p>
+
+                <div class="grid">
+
+                    <article class="card">
+                        <span class="tag">Term 1</span>
+                        <h3>Defined project scope</h3>
+                        <p>
+                            Established the project objectives,
+                            scope, constraints and stakeholder
+                            needs through research and discussions.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Term 1</span>
+                        <h3>Design specifications</h3>
+                        <p>
+                            Developed requirements and evaluation
+                            criteria to guide the design and
+                            assessment of potential solutions.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Term 2 · Planned</span>
+                        <h3>Prototype development</h3>
+                        <p>
+                            Develop the assessment methodology,
+                            implement the decision-support tool
+                            and test it against the established
+                            requirements.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="callout">
+                    <strong>Current project status</strong>
+
+                    <p>
+                        This project is ongoing. The work presented
+                        here reflects our Term 1 conceptual design
+                        and planning activities. Detailed implementation,
+                        prototype testing and validation are planned
+                        for Term 2.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Closing Statement -->
+
+        <section>
+            <div class="container">
+                <div class="highlight-section">
+
+                    <span class="eyebrow">
+                        Looking ahead
+                    </span>
+
+                    <h2>More than just a risk score.</h2>
+
+                    <p>
+                        The goal of our project is to develop
+                        a tool that helps people understand
+                        the vulnerabilities affecting their
+                        facilities, recognize the limitations
+                        of available information and make more
+                        informed decisions about water resilience.
+                    </p>
+
+                    <a href="reflection.html" class="button">
+                        Read my reflection →
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <span>© 2026 Nandini Anaparti</span>
+            <span>ENGR 499 · UBC Okanagan</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
