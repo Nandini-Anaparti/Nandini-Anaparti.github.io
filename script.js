@@ -73,7 +73,6 @@ if (reflection && wordCountDisplay) {
 
 }
 
-
 /* Technical Skills */
 
 const technicalSkills = [
@@ -81,44 +80,82 @@ const technicalSkills = [
     {
         title: "Programming Languages",
         skills: [
-            "Python", "Java", "C++", "C#",
-            "JavaScript", "SQL", "MATLAB", "R",
+            "Python",
+            "Java",
+            "C++",
+            "C#",
+            "JavaScript",
+            "SQL",
+            "MATLAB",
+            "R",
             "HTML/CSS"
         ]
     },
 
     {
-        title: "Software Development",
+        title: "Software Engineering",
         skills: [
-            "FastAPI", "React.js", "REST APIs",
-            "PyQt5", "JSON", "SOLID Principles"
+            "Backend Development",
+            "REST APIs",
+            "FastAPI",
+            "React.js",
+            "PyQt5",
+            "SOLID Principles",
+            "Software Architecture",
+            "Legacy Software",
+            "Software Maintenance"
         ]
     },
 
     {
-        title: "Industrial Automation",
+        title: "Software Quality & Testing",
         skills: [
-            "Siemens TIA Portal", "PLC Programming",
-            "OPC UA", "HMI", "MES", "RFID",
-            "Cyber-Physical Systems"
+            "Test-First Development",
+            "Regression Testing",
+            "Automated Testing",
+            "Unit Testing",
+            "Integration Testing",
+            "Debugging",
+            "pytest"
         ]
     },
 
     {
-        title: "Databases",
+        title: "Industrial Automation & Control Systems",
         skills: [
-            "Microsoft SQL", "SQLite",
-            "Firebase Realtime Database"
+            "PLC Programming",
+            "Siemens TIA Portal",
+            "OPC UA",
+            "HMI Development",
+            "MES",
+            "RFID",
+            "Cyber-Physical Systems",
+            "System Integration"
         ]
     },
 
     {
-        title: "Machine Learning",
+        title: "Databases & Data Integration",
         skills: [
-            "scikit-learn", "Supervised Learning",
-            "PCA", "Logistic Regression",
+            "Microsoft SQL",
+            "SQLite",
+            "Firebase Realtime Database",
+            "JSON",
+            "Data Integration",
+            "Database Debugging"
+        ]
+    },
+
+    {
+        title: "Machine Learning & Data Analysis",
+        skills: [
+            "scikit-learn",
+            "Supervised Learning",
+            "PCA",
+            "Logistic Regression",
             "Multi-Layer Perceptron",
             "Image Classification",
+            "Data Preprocessing",
             "Model Evaluation"
         ]
     },
@@ -126,33 +163,50 @@ const technicalSkills = [
     {
         title: "IoT & Embedded Systems",
         skills: [
-            "Raspberry Pi", "MIT App Inventor",
-            "Sensor Integration", "Logisim",
-            "Mobile Application Development"
+            "Raspberry Pi",
+            "MIT App Inventor",
+            "Internet of Things",
+            "Sensor Integration",
+            "Logisim"
         ]
     },
 
     {
-        title: "Development & Testing",
+        title: "Development Tools & Practices",
         skills: [
-            "Git", "GitHub", "Docker",
-            "GitHub Actions", "pytest",
-            "CI/CD", "Unit Testing",
-            "Integration Testing"
+            "Git",
+            "GitHub",
+            "Docker",
+            "GitHub Actions",
+            "CI/CD",
+            "Agile Development",
+            "Code Reviews"
+        ]
+    },
+
+    {
+        title: "UI & Application Development",
+        skills: [
+            "User Interface Design",
+            "UI Modernization",
+            "Web Application Development",
+            "Mobile Application Development",
+            "Usability"
         ]
     },
 
     {
         title: "Engineering & Documentation",
         skills: [
-            "Requirements Engineering",
-            "System Design",
             "Knowledge Management",
-            "Risk Assessment",
             "Technical Writing",
             "Software Documentation",
+            "Requirements Engineering",
+            "System Design",
+            "Risk Assessment",
             "Project Scheduling",
-            "Work Breakdown Structures"
+            "Work Breakdown Structures",
+            "Multidisciplinary Collaboration"
         ]
     }
 
