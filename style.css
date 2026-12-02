@@ -768,3 +768,40 @@ button:focus-visible {
     margin-top: 8px;
     margin-bottom: 0;
 }
+
+/* Project external links */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.project-links a {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+}
+
+.project-links a:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.card .skills {
+    margin-top: 20px;
+}
+
+.card .skill {
+    font-size: 12px;
+    padding: 5px 10px;
+    background: var(--background);
+}
