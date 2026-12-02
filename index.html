@@ -252,10 +252,11 @@
                 <span class="eyebrow">Selected work</span>
                 <h2>My projects</h2>
 
-                <div class="grid">
+                <div class="grid grid-two">
 
                     <article class="card">
                         <span class="tag">ENGR 499</span>
+                        <span class="tag">Group Project</span>
                         <span class="tag">In progress</span>
 
                         <h3>
@@ -277,7 +278,10 @@
                     </article>
 
                     <article class="card">
+
                         <span class="tag">Software Engineering</span>
+                        <span class="tag">Group Project</span>
+                        <span class="tag">2026</span>
 
                         <h3>Restaurant Management API</h3>
 
@@ -296,27 +300,79 @@
                             Explore my GitHub →
                         </a>
                     </article>
-
+                    
                     <article class="card">
 
                         <span class="tag">CMPE 246</span>
-                        <span class="tag">Group Project</span>
+                        <span class="tag">Internet of Things</span>
                         <span class="tag">2025</span>
 
-                        <h3>Garden Tech</h3>
+                        <h3>Garden Tech – Smart IoT Gardening System</h3>
 
                         <p>
-                            A collaborative Computer Engineering project
-                            exploring the application of technology to gardening.
-                            The project combines my interests in engineering,
-                            automation, and environmental sustainability.
+                            An IoT-based smart gardening system designed to
+                            simplify plant care through environmental monitoring,
+                            remote control, and automated irrigation.
+                            The system allows users to monitor growing conditions
+                            and manage watering through a mobile application.
+                        </p>
+
+                        <h4>Key Features</h4>
+
+                        <ul class="project-features">
+                            <li>Temperature and humidity monitoring</li>
+                            <li>Soil moisture and light intensity monitoring</li>
+                            <li>Remote water pump control</li>
+                            <li>Manual and automatic irrigation modes</li>
+                            <li>Firebase Realtime Database integration</li>
+                            <li>Mobile application for monitoring and control</li>
+                        </ul>
+
+                        <h4>My Contributions</h4>
+
+                        <p>
+                            Developed the Smart IoT Garden mobile application
+                            using MIT App Inventor and integrated it with
+                            Firebase Realtime Database. Designed the user
+                            interface to display environmental sensor readings,
+                            retrieve updated data, and send control commands
+                            for the water pump and Raspberry Pi.
                         </p>
 
                         <div class="skills">
-                            <span class="skill">Computer Engineering</span>
+                            <span class="skill">Internet of Things</span>
+                            <span class="skill">MIT App Inventor</span>
                             <span class="skill">Firebase</span>
-                            <span class="skill">Team Collaboration</span>
+                            <span class="skill">Raspberry Pi</span>
+                            <span class="skill">Mobile App Development</span>
+                            <span class="skill">Automation</span>
+                            <span class="skill">UI Design</span>
+                            <span class="skill">Sensor Integration</span>
                         </div>
+
+                        <!-- Project Demonstration -->
+
+                        <figure class="video-figure">
+
+                            <div class="video-container">
+
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/2xgpNUn1rTo"
+                                    title="Garden Tech Project Demonstration"
+                                    loading="lazy"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </div>
+
+                            <figcaption>
+                                Garden Tech project demonstration showcasing
+                                our smart gardening system and its functionality.
+                            </figcaption>
+
+                        </figure>
 
                         <div class="project-links">
 
@@ -332,10 +388,10 @@
                                 GitHub ↗
                             </a>
 
-                            <a href="https://www.youtube.com/channel/UCmVqsKeDOHEItNRbO5lZq9Q"
+                            <a href="https://youtu.be/2xgpNUn1rTo"
                             target="_blank"
                             rel="noopener noreferrer">
-                                YouTube ↗
+                                Project Demo ↗
                             </a>
 
                             <a href="https://www.instagram.com/gardenntech/"
@@ -347,6 +403,109 @@
                         </div>
 
                     </article>
+
+
+                    <article class="card">
+
+                        <span class="tag">ENGR 418</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">2026</span>
+
+                        <h3>Rock-Paper-Scissors Image Classification</h3>
+
+                        <p>
+                            A collaborative machine learning project focused on
+                            classifying images of hand gestures into rock, paper,
+                            and scissors using supervised learning algorithms.
+                            Our team explored the effects of image preprocessing,
+                            dimensionality reduction, and model selection on
+                            classification performance and generalization.
+                        </p>
+
+                        <p>
+                            We compared Logistic Regression, Principal Component
+                            Analysis (PCA) combined with Logistic Regression,
+                            and Multi-Layer Perceptron (MLP) models using
+                            separate training and testing datasets.
+                        </p>
+
+                        <div class="ml-results">
+
+                            <h4>Experimental Results</h4>
+
+                            <p class="results-subtitle">
+                                Classification accuracy on the independent test dataset.
+                            </p>
+
+                            <div class="result-row">
+                                <div class="result-label">
+                                    <span>Logistic Regression</span>
+                                    <strong>55.91%</strong>
+                                </div>
+                                <div class="result-track">
+                                    <div class="result-bar" style="width: 55.91%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="result-row">
+                                <div class="result-label">
+                                    <span>PCA + Logistic Regression</span>
+                                    <strong>58.60%</strong>
+                                </div>
+                                <div class="result-track">
+                                    <div class="result-bar best-model"
+                                        style="width: 58.60%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="result-row">
+                                <div class="result-label">
+                                    <span>Multi-Layer Perceptron</span>
+                                    <strong>53.76%</strong>
+                                </div>
+                                <div class="result-track">
+                                    <div class="result-bar" style="width: 53.76%;"></div>
+                                </div>
+                            </div>
+
+                            <p class="result-insight">
+                                Despite achieving high validation accuracy, the models
+                                performed considerably worse on unseen test images.
+                                This highlighted the importance of dataset
+                                representativeness and evaluating a model's ability
+                                to generalize beyond its training data.
+                            </p>
+
+                        </div>
+
+                        <h4>My Contributions</h4>
+
+                        <p>
+                            Contributed to project selection, dataset identification,
+                            GitHub repository setup, and the development of our
+                            experimental approach for preprocessing, model selection,
+                            and parameter tuning.
+                        </p>
+
+                        <div class="skills">
+                            <span class="skill">Python</span>
+                            <span class="skill">Scikit-learn</span>
+                            <span class="skill">Machine Learning</span>
+                            <span class="skill">Image Classification</span>
+                            <span class="skill">Logistic Regression</span>
+                            <span class="skill">PCA</span>
+                            <span class="skill">Neural Networks</span>
+                            <span class="skill">Data Preprocessing</span>
+                        </div>
+
+                        <div class="project-links">
+
+                            <!-- Add your ML GitHub repository link here -->
+
+                        </div>
+
+                    </article>
+
 
                 </div>
             </div>
