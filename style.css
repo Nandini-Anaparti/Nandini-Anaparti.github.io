@@ -920,3 +920,134 @@ button:focus-visible {
     color: var(--muted);
     margin-top: 10px;
 }
+
+/* Featured Capstone Project */
+
+.featured-project {
+    grid-column: 1 / -1;
+    background: linear-gradient(
+        120deg,
+        var(--surface),
+        var(--secondary)
+    );
+    border: 1px solid #a4cdbb;
+    padding: 35px;
+}
+
+.featured-project h3 {
+    font-size: 1.8rem;
+}
+
+.featured-project p {
+    max-width: 850px;
+}
+
+@media (max-width: 768px) {
+    .featured-project {
+        padding: 24px;
+    }
+}
+
+section[id] {
+    scroll-margin-top: 100px;
+}
+
+
+/* Professional Experience */
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.experience-card {
+    padding: 30px;
+}
+
+.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.experience-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 6px;
+}
+
+.experience-header h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.experience-location {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.experience-header .tag {
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .experience-card {
+        padding: 22px;
+    }
+}
+
+
+/* Certifications */
+
+.certification-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.certification-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.certification-icon {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: var(--secondary);
+    color: var(--primary);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.certification-card h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.certification-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+
+    .certification-list {
+        grid-template-columns: 1fr;
+    }
+
+}
