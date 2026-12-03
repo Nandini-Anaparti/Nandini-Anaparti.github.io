@@ -1864,6 +1864,7 @@ iframe:focus-visible,
 
 }
 
+
 /* ==================================================
    30. LIFE OUTSIDE ENGINEERING
    ================================================== */
@@ -1876,13 +1877,23 @@ iframe:focus-visible,
     overflow: hidden;
 }
 
-.personal-image {
+/* Personal photographs and videos */
+
+.personal-image,
+.personal-video {
+    display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+    height: auto;
+    max-height: 450px;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
     border-radius: 12px;
     margin-bottom: 22px;
+    background: var(--background);
 }
+
+/* Personal card typography */
 
 .personal-card h3 {
     font-size: 1.3rem;
@@ -1903,15 +1914,27 @@ iframe:focus-visible,
     font-weight: 600;
 }
 
+/* Mobile responsiveness */
+
 @media (max-width: 768px) {
 
-    .personal-image {
-        aspect-ratio: 16 / 10;
+    .personal-image,
+    .personal-video {
+        max-height: 400px;
         margin-bottom: 18px;
     }
 
     .personal-card h3 {
         font-size: 1.15rem;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .personal-image,
+    .personal-video {
+        max-height: 350px;
     }
 
 }
