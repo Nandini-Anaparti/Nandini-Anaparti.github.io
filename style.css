@@ -1863,3 +1863,55 @@ iframe:focus-visible,
     }
 
 }
+
+/* ==================================================
+   30. LIFE OUTSIDE ENGINEERING
+   ================================================== */
+
+.personal-grid {
+    margin-top: 30px;
+}
+
+.personal-card {
+    overflow: hidden;
+}
+
+.personal-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.personal-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 14px;
+}
+
+.personal-card p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.personal-card p:last-child {
+    margin-bottom: 0;
+}
+
+.personal-card em {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+
+    .personal-image {
+        aspect-ratio: 16 / 10;
+        margin-bottom: 18px;
+    }
+
+    .personal-card h3 {
+        font-size: 1.15rem;
+    }
+
+}
