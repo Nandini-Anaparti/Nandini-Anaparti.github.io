@@ -1915,20 +1915,3 @@ iframe:focus-visible,
     }
 
 }
-
-.personal-video {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: contain;
-    border-radius: 12px;
-    margin-bottom: 22px;
-    background: var(--primary-dark);
-}
-
-@media (max-width: 768px) {
-    .personal-video {
-        aspect-ratio: 16 / 10;
-        margin-bottom: 18px;
-    }
-}
