@@ -547,23 +547,14 @@ header {
    than stretching to match the tallest card in a row.
 */
 
+/* Equal-height project cards */
+
 #projects .grid {
     align-items: stretch;
 }
 
-/* Equal-height project cards, excluding the capstone */
-
 #projects .card:not(.featured-project) {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-}
-
-/* Keep external project links at the bottom */
-
-#projects .card:not(.featured-project) .project-links {
-    margin-top: auto;
-    padding-top: 24px;
+    height: auto;
 }
 
 /* Preserve the featured capstone layout */
