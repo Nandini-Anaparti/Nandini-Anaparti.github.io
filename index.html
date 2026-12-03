@@ -1394,11 +1394,18 @@
 
                     <article class="card personal-card">
 
-                        <iframe src="assets/personal/denis.mp4"
-                                    title="My dog, Denis" loading="lazy"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-                        </iframe>
+                        <video class="personal-video"
+                            autoplay
+                            muted
+                            loop
+                            playsinline
+                            controls
+                            aria-label="My dog, Denis">
+
+                            <source src="assets/personal/denis.mp4"
+                                    type="video/mp4">
+
+                        </video>
 
                         <h3>Family & my favourite four-legged companion</h3>
 
