@@ -548,7 +548,29 @@ header {
 */
 
 #projects .grid {
-    align-items: start;
+    align-items: stretch;
+}
+
+/* Equal-height project cards, excluding the capstone */
+
+#projects .card:not(.featured-project) {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Keep external project links at the bottom */
+
+#projects .card:not(.featured-project) .project-links {
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+/* Preserve the featured capstone layout */
+
+#projects .featured-project {
+    grid-column: 1 / -1;
+    height: auto;
 }
 
 .project-features {
