@@ -14,6 +14,10 @@ ongoing record of my development as an engineer.
 
 [Visit my ePortfolio](https://nandini-anaparti.github.io/)
 
+## Portfolio Preview
+
+[![Engineering ePortfolio Preview](assets/portfolio-preview.png)](https://nandini-anaparti.github.io/)
+
 ## About the Portfolio
 
 The portfolio provides an overview of my:
