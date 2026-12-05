@@ -542,26 +542,10 @@ header {
    10. PROJECT CARDS
    ================================================== */
 
-/*
-   Project cards retain their natural height rather
-   than stretching to match the tallest card in a row.
-*/
-
-/* Equal-height project cards */
+/* Equal-height project cards within each row */
 
 #projects .grid {
     align-items: stretch;
-}
-
-#projects .card:not(.featured-project) {
-    height: auto;
-}
-
-/* Preserve the featured capstone layout */
-
-#projects .featured-project {
-    grid-column: 1 / -1;
-    height: auto;
 }
 
 .project-features {
@@ -842,7 +826,6 @@ figcaption {
     color: var(--muted);
     margin-top: 10px;
 }
-
 
 /* ==================================================
    15. MACHINE LEARNING PROJECT RESULTS
@@ -1952,7 +1935,6 @@ iframe:focus-visible,
 
 }
 
-
 /* ==================================================
    31. PROJECT PREVIEW IMAGES
    ================================================== */
@@ -1963,11 +1945,11 @@ iframe:focus-visible,
 
 .project-preview a {
     display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
 
     border: 1px solid var(--border);
     border-radius: 12px;
-
-    background: var(--background);
 
     overflow: hidden;
     cursor: zoom-in;
@@ -1980,29 +1962,36 @@ iframe:focus-visible,
 .project-image {
     display: block;
     width: 100%;
-    height: 260px;
+    height: 100%;
 
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
 
-    background: var(--background);
-    border-radius: 12px;
-}
-
-.project-preview a:hover {
-    border-color: var(--primary);
-    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
 }
 
 .project-preview figcaption {
     color: var(--muted);
     font-size: 12px;
     line-height: 1.6;
-
     margin-top: 10px;
     margin-bottom: 0;
 }
 
+/* Hover effects */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .project-preview a:hover {
+        border-color: var(--primary);
+        box-shadow: var(--shadow);
+    }
+
+    .project-preview a:hover .project-image {
+        transform: scale(1.03);
+    }
+
+}
 
 /* Mobile responsiveness */
 
@@ -2016,13 +2005,14 @@ iframe:focus-visible,
         font-size: 11px;
     }
 
-    .project-image {
-        height: 220px;
-    }
 }
 
-@media (max-width: 480px) {
-    .project-image {
-        height: 180px;
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .project-preview a:hover .project-image {
+        transform: none;
     }
+
 }
