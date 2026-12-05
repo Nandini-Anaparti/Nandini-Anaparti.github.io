@@ -1979,15 +1979,14 @@ iframe:focus-visible,
 
 .project-image {
     display: block;
-
     width: 100%;
-    height: auto;
+    height: 260px;
 
-    aspect-ratio: 16 / 9;
     object-fit: contain;
     object-position: center;
 
     background: var(--background);
+    border-radius: 12px;
 }
 
 .project-preview a:hover {
@@ -2017,4 +2016,13 @@ iframe:focus-visible,
         font-size: 11px;
     }
 
+    .project-image {
+        height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-image {
+        height: 180px;
+    }
 }
